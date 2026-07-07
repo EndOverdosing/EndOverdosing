@@ -1,78 +1,121 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=120&text=@EndOverdosing&fontSize=42&fontColor=ffffff" alt="@EndOverdosing">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=@EndOverdosing&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="@EndOverdosing">
 </p>
+
 <p align="center">
-Building products for the web.
+  Building modern software for the web.
 </p>
+
 <br>
-I like building software that's simple to use, fast to load, and enjoyable to work with. Most of my projects revolve around APIs, AI, media, privacy, and developer tooling.
+
+I enjoy building products that are fast, simple, and thoughtfully designed. Most of my work revolves around APIs, AI, media, privacy, and developer tooling.
+
 ---
+
 ## Selected Work
+
 ### Vyla Entertainment
+
 <a href="https://github.com/vyla-entertainment">
-<img src="https://vyla.pages.dev/assets/images/thumbnail.png" alt="Vyla Entertainment">
+  <img src="https://vyla.pages.dev/assets/images/thumbnail.png" alt="Vyla Entertainment">
 </a>
+
 A unified entertainment ecosystem for streaming, media discovery, and developer APIs.
-**GitHub**  
+
 https://github.com/vyla-entertainment
-<br>
+
+---
+
 ### Vexa Intelligence
+
 <a href="https://github.com/vexa-intelligence">
-<img src="https://raw.githubusercontent.com/vexa-intelligence/ai/refs/heads/main/public/assets/banner.png" alt="Vexa Intelligence">
+  <img src="https://raw.githubusercontent.com/vexa-intelligence/ai/main/public/assets/banner.png" alt="Vexa Intelligence">
 </a>
-A multi-model AI platform focused on making text and image generation accessible through one simple API.
-**GitHub**  
+
+A unified AI platform for text and image generation powered by multiple models.
+
 https://github.com/vexa-intelligence
-<br>
+
+---
+
 ### Pyla Games
+
 <a href="https://github.com/pyla-games">
-<img src="https://raw.githubusercontent.com/pyla-games/frontend/refs/heads/main/images/banner.png" alt="Pyla Games">
+  <img src="https://raw.githubusercontent.com/pyla-games/frontend/main/images/banner.png" alt="Pyla Games">
 </a>
-A modern game discovery platform built around a lightweight API and responsive browsing experience.
-**GitHub**  
+
+A modern game discovery platform powered by a unified API.
+
 https://github.com/pyla-games
-<br>
+
+---
+
 ### Soundcloak API
+
 <a href="https://github.com/soundcloak-api">
-<img src="https://images.unsplash.com/photo-1739675242031-cb6c3b076e4f?fm=jpg&q=80&w=1600&auto=format&fit=crop" alt="Soundcloak API">
+  <img src="https://images.unsplash.com/photo-1739675242031-cb6c3b076e4f?auto=format&fit=crop&w=1800&q=80" alt="Soundcloak API">
 </a>
-A REST API for music discovery, streaming, and metadata built on top of Soundcloak.
-**GitHub**  
+
+A REST API for music discovery, streaming, and metadata.
+
 https://github.com/soundcloak-api
-<br>
+
+---
+
 ### Ovala
+
 <a href="https://github.com/EndOverdosing/Ovala">
-<img src="https://ovala.pages.dev/images/banner.png" alt="Ovala">
+  <img src="https://ovala.pages.dev/images/banner.png" alt="Ovala">
 </a>
-A privacy-first web proxy with a clean interface and a focus on performance.
-**GitHub**  
+
+A privacy-first web proxy built with a focus on performance and simplicity.
+
 https://github.com/EndOverdosing/Ovala
-<br>
+
+---
+
 ### Soluna Development
+
 <a href="https://github.com/soluna-development">
-<img src="https://raw.githubusercontent.com/EndOverdosing/Soluna-API/refs/heads/main/images/banner.png" alt="Soluna">
+  <img src="https://raw.githubusercontent.com/EndOverdosing/Soluna-API/main/images/banner.png" alt="Soluna Development">
 </a>
+
 Developer tools and utilities built for the Roblox community.
-**GitHub**  
+
 https://github.com/soluna-development
-<br>
+
+---
+
 ### Palyra
+
 <a href="https://github.com/EndOverdosing/Palyra">
-<img src="https://raw.githubusercontent.com/EndOverdosing/Palyra/refs/heads/main/public/images/banner-rounded.png" alt="Palyra">
+  <img src="https://raw.githubusercontent.com/EndOverdosing/Palyra/main/public/images/banner-rounded.png" alt="Palyra">
 </a>
-A privacy-first messaging platform for secure conversations and real-time communication.
-**GitHub**  
+
+A privacy-first messaging platform for secure communication.
+
 https://github.com/EndOverdosing/Palyra
-<br>
+
+---
+
 ### Cyron
+
 <a href="https://github.com/EndOverdosing/Cyron">
-<img src="https://raw.githubusercontent.com/EndOverdosing/Cyron/refs/heads/main/static/assets/banner.png" alt="Cyron">
+  <img src="https://raw.githubusercontent.com/EndOverdosing/Cyron/main/static/assets/banner.png" alt="Cyron">
 </a>
+
 A privacy-focused search platform that aggregates results through a unified API.
-**GitHub**  
+
 https://github.com/EndOverdosing/Cyron
+
 ---
+
 ## Technologies
-JavaScript · TypeScript · Node.js · Python · Cloudflare · Docker · Express · Flask
+
+`JavaScript` · `TypeScript` · `Node.js` · `Python` · `Cloudflare` · `Docker` · `Express` · `Flask`
+
 ---
-> I build software because I enjoy solving interesting problems and creating products that people genuinely like using.
+
+<p align="center">
+  <sub>Building software that's fast, simple, and enjoyable to use.</sub>
+</p>
