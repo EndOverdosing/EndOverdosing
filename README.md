@@ -1,5 +1,5 @@
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=@EndOverdosing&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="@EndOverdosing">
+  <img src="https://capsule-render.vercel.app/api?type=transparent&height=110&text=@endoverdosing&fontSize=42&fontColor=ffffff&animation=fadeIn" alt="@endoverdosing">
 </p>
 
 <p align="center">
@@ -80,7 +80,7 @@ https://github.com/EndOverdosing/Ovala
   <img src="https://raw.githubusercontent.com/EndOverdosing/Soluna-API/main/images/banner.png" alt="Soluna Development">
 </a>
 
-Developer tools and utilities built for the Roblox community.
+Roblox script's for various games. All keyless.
 
 https://github.com/soluna-development
 
@@ -112,7 +112,7 @@ https://github.com/EndOverdosing/Cyron
 
 ## Technologies
 
-`JavaScript` · `TypeScript` · `Node.js` · `Python` · `Cloudflare` · `Docker` · `Express` · `Flask`
+`JavaScript` · `HTML` · `CSS` · `Node.js` · `Python` `Lua` · `Cloudflare` · `Docker` · `Express` · `Flask`
 
 ---
 
