@@ -17,7 +17,7 @@ I enjoy building products that are fast, simple, and thoughtfully designed. Most
 ### Vyla Entertainment
 
 <a href="https://github.com/vyla-entertainment">
-  <img src="https://vyla.pages.dev/assets/images/thumbnail.png" alt="Vyla Entertainment">
+  <img src="https://vyla.cc/assets/images/thumbnail.png" alt="Vyla Entertainment">
 </a>
 
 A unified entertainment ecosystem for streaming, media discovery, and developer APIs.
